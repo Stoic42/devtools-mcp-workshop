@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevTools MCP - Chrome DevTools MCP Workshop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">DevTools MCP Workshop</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="gdg-devfest.html">GDG & DevFest</a></li>
+                <li><a href="devtools-mcp.html" class="active">DevTools MCP</a></li>
+                <li><a href="about-me.html">关于我</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Chrome DevTools MCP</h1>
+                <p class="page-subtitle">了解 Model Context Protocol 如何赋能 AI 驱动的 Web 开发</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="content-card">
+                    <h2>什么是 MCP？</h2>
+                    <p>Model Context Protocol (MCP) 是一个开放标准，用于连接 AI 助手和外部数据源、工具和服务。它使 AI 助手能够访问实时信息、执行操作并与各种系统交互。</p>
+                    <p>MCP 的核心思想是让 AI 助手能够"看到"和"操作"真实世界，而不仅仅是基于训练数据进行对话。</p>
+                </div>
+
+                <div class="content-card">
+                    <h2>Chrome DevTools MCP Server</h2>
+                    <p>Chrome DevTools MCP Server 是一个实现了 MCP 协议的服务器，它允许 AI 助手通过 Chrome DevTools Protocol (CDP) 来控制浏览器。</p>
+                    <p>通过这个工具，AI 助手可以：</p>
+                    <ul class="feature-list">
+                        <li>自动打开网页并导航</li>
+                        <li>截取页面截图</li>
+                        <li>检查 DOM 结构和样式</li>
+                        <li>执行 JavaScript 代码</li>
+                        <li>监控网络请求和性能指标</li>
+                        <li>调试 JavaScript 错误</li>
+                        <li>修改页面内容和样式</li>
+                    </ul>
+                </div>
+
+                <div class="content-card">
+                    <h2>实际应用场景</h2>
+                    <div class="use-cases">
+                        <div class="use-case">
+                            <h3>🔍 自动化调试</h3>
+                            <p>AI 可以自动发现网页问题，分析错误原因，并生成修复方案。你只需要告诉 AI "检查这个页面有什么问题"，它就能帮你找到并修复 Bug。</p>
+                        </div>
+                        <div class="use-case">
+                            <h3>⚡ 性能优化</h3>
+                            <p>AI 可以分析网页性能，识别性能瓶颈，并提供优化建议。它能够实时监控页面加载时间、资源大小等指标。</p>
+                        </div>
+                        <div class="use-case">
+                            <h3>🎨 样式调整</h3>
+                            <p>AI 可以直接在浏览器中修改 CSS，实时预览效果，无需手动刷新页面。你可以说"把这个按钮改成蓝色"，AI 会立即执行。</p>
+                        </div>
+                        <div class="use-case">
+                            <h3>🚀 快速建站</h3>
+                            <p>通过自然语言描述，AI 可以生成完整的网站代码，并在浏览器中实时测试和调整，实现真正的"零代码"建站体验。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <h2>技术架构</h2>
+                    <div class="architecture">
+                        <div class="arch-item">
+                            <h3>Chrome DevTools Protocol (CDP)</h3>
+                            <p>Google Chrome 提供的调试协议，用于与浏览器进行通信</p>
+                        </div>
+                        <div class="arch-item">
+                            <h3>Model Context Protocol (MCP)</h3>
+                            <p>连接 AI 助手和外部工具的开放标准</p>
+                        </div>
+                        <div class="arch-item">
+                            <h3>AI 助手</h3>
+                            <p>支持 MCP 的 AI 助手（如 Cursor、Claude Desktop 等）</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <h2>开始使用</h2>
+                    <p>要开始使用 Chrome DevTools MCP，你需要：</p>
+                    <ol class="steps-list">
+                        <li>安装支持 MCP 的 AI 客户端（如 Cursor 或 VS Code）</li>
+                        <li>配置 Chrome DevTools MCP Server</li>
+                        <li>在 AI 对话中启用 DevTools MCP 工具</li>
+                        <li>开始使用自然语言控制浏览器！</li>
+                    </ol>
+                    <p class="link-box">
+                        <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" class="external-link">
+                            📖 查看官方文档
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Chrome DevTools MCP Workshop. Built with ❤️ using DevTools MCP.</p>
+        </div>
+    </footer>
+</body>
+</html>
+
